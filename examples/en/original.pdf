@@ -1,0 +1,70 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612.00 792.00] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 803 >>
+stream
+BT
+/F2 20.00 Tf
+1 0 0 1 72.00 716.00 Tm
+(Alex Chen) Tj
+/F1 11.00 Tf
+1 0 0 1 72.00 697.00 Tm
+(alex.chen@example.com | 555-0100 | Example City) Tj
+/F2 13.00 Tf
+1 0 0 1 72.00 659.00 Tm
+(EXPERIENCE) Tj
+/F2 11.00 Tf
+1 0 0 1 72.00 639.00 Tm
+(Northstar Tech - Analyst) Tj
+/F1 11.00 Tf
+1 0 0 1 84.00 619.00 Tm
+(Responsible for weekly reporting for 4 stakeholders) Tj
+/F1 11.00 Tf
+1 0 0 1 84.00 601.00 Tm
+(Helped maintain dashboards for the analytics team) Tj
+/F1 11.00 Tf
+1 0 0 1 84.00 583.00 Tm
+(Worked on cleanup of 1200 duplicate records) Tj
+/F2 13.00 Tf
+1 0 0 1 72.00 543.00 Tm
+(EDUCATION) Tj
+/F1 11.00 Tf
+1 0 0 1 72.00 523.00 Tm
+(Example University - B.S. Example Studies) Tj
+/F2 13.00 Tf
+1 0 0 1 72.00 483.00 Tm
+(SKILLS) Tj
+/F1 11.00 Tf
+1 0 0 1 72.00 463.00 Tm
+(SQL, spreadsheets, stakeholder notes) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000257 00000 n 
+0000001111 00000 n 
+0000001181 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1256
+%%EOF
